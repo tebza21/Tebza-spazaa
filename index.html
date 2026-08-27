@@ -1,0 +1,3630 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Tebza Spaza - Student convenience store in Botshabelo.">
+
+<title>
+Tebza Spaza | Student Convenience Store
+</title>
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #172019;
+    background: #f6f8f7;
+    line-height: 1.6;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+
+    background: rgba(255,255,255,0.97);
+
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid #dfe6e1;
+
+}
+
+.navbar {
+
+    max-width: 1200px;
+
+    min-height: 72px;
+
+    margin: auto;
+
+    padding: 12px 24px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+}
+
+.logo {
+
+    color: #145c36;
+
+    font-size: 25px;
+
+    font-weight: 800;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+}
+
+.nav-links {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+}
+
+.nav-links a {
+
+    color: #172019;
+
+    text-decoration: none;
+
+    padding: 9px 12px;
+
+    border-radius: 7px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+.nav-links a:hover {
+
+    color: #145c36;
+
+    background: #edf5f0;
+
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.menu-button {
+
+    display: none;
+
+    border: 1px solid #d8e1db;
+
+    background: white;
+
+    color: #145c36;
+
+    width: 43px;
+
+    height: 43px;
+
+    border-radius: 8px;
+
+    font-size: 21px;
+
+}
+
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+.container {
+
+    width: min(1200px, 100%);
+
+    margin: auto;
+
+    padding: 0 24px;
+
+}
+
+section {
+
+    padding: 80px 24px;
+
+}
+
+.label {
+
+    color: #145c36;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+}
+
+h1,
+h2,
+h3 {
+
+    line-height: 1.15;
+
+}
+
+h1 {
+
+    font-size: clamp(42px, 6vw, 76px);
+
+    margin: 18px 0;
+
+    letter-spacing: -2px;
+
+}
+
+h1 span {
+
+    color: #145c36;
+
+}
+
+h2 {
+
+    font-size: clamp(30px, 4vw, 42px);
+
+    margin: 12px 0 20px;
+
+    letter-spacing: -0.8px;
+
+}
+
+p {
+
+    line-height: 1.7;
+
+}
+
+.muted {
+
+    color: #68756e;
+
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+.button {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 46px;
+
+    border: none;
+
+    background: #145c36;
+
+    color: white;
+
+    padding: 12px 19px;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    transition: 0.2s;
+
+}
+
+.button:hover {
+
+    background: #0d4728;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+    0 6px 18px rgba(20,92,54,0.18);
+
+}
+
+.button.white {
+
+    background: white;
+
+    color: #145c36;
+
+    border: 1px solid #145c36;
+
+}
+
+.button.white:hover {
+
+    background: #edf5f0;
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    background:
+
+    radial-gradient(
+        circle at 90% 20%,
+        rgba(20,92,54,0.10),
+        transparent 35%
+    ),
+
+    #edf5f0;
+
+    padding: 110px 24px 100px;
+
+}
+
+.hero p {
+
+    max-width: 690px;
+
+    font-size: clamp(16px, 2vw, 19px);
+
+    color: #68756e;
+
+    margin-bottom: 28px;
+
+}
+
+.hero-buttons {
+
+    display: flex;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.section-title {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    gap: 25px;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* =========================================================
+   SEARCH
+========================================================= */
+
+.search-area {
+
+    display: flex;
+
+    gap: 12px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 28px;
+
+}
+
+.search-area input {
+
+    flex: 1;
+
+    min-width: 250px;
+
+}
+
+.category-buttons {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+}
+
+.category-buttons button {
+
+    padding: 10px 15px;
+
+    background: white;
+
+    color: #172019;
+
+    border: 1px solid #d8e1db;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+
+}
+
+.category-buttons button:hover {
+
+    border-color: #145c36;
+
+    color: #145c36;
+
+}
+
+.category-buttons button.active {
+
+    background: #145c36;
+
+    color: white;
+
+    border-color: #145c36;
+
+}
+
+
+/* =========================================================
+   PRODUCTS
+========================================================= */
+
+.product-grid {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(4, 1fr);
+
+    gap: 22px;
+
+}
+
+.product {
+
+    background: white;
+
+    border: 1px solid #dfe6e1;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+    0 3px 14px rgba(16,25,20,0.04);
+
+    transition: 0.2s;
+
+}
+
+.product:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+    0 12px 30px rgba(16,25,20,0.10);
+
+}
+
+.product-image {
+
+    display: block;
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    background: #edf5f0;
+
+}
+
+.product-info {
+
+    padding: 18px;
+
+}
+
+.product-info small {
+
+    color: #145c36;
+
+    font-weight: 800;
+
+    text-transform: uppercase;
+
+    font-size: 11px;
+
+    letter-spacing: 0.7px;
+
+}
+
+.product-info h3 {
+
+    margin: 8px 0;
+
+    font-size: 19px;
+
+}
+
+.product-info p {
+
+    color: #68756e;
+
+    font-size: 14px;
+
+    min-height: 48px;
+
+}
+
+
+/* =========================================================
+   GREEN SECTION
+========================================================= */
+
+.green-section {
+
+    background: #edf5f0;
+
+}
+
+.two-column {
+
+    display: grid;
+
+    grid-template-columns:
+    1fr 1fr;
+
+    gap: 55px;
+
+    align-items: start;
+
+}
+
+
+/* =========================================================
+   CARDS
+========================================================= */
+
+.card {
+
+    background: white;
+
+    border: 1px solid #dfe6e1;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    box-shadow:
+    0 5px 20px rgba(16,25,20,0.04);
+
+}
+
+
+/* =========================================================
+   FORMS
+========================================================= */
+
+input,
+textarea,
+select {
+
+    width: 100%;
+
+    padding: 14px 15px;
+
+    margin-bottom: 13px;
+
+    background: white;
+
+    color: #172019;
+
+    border: 1px solid #d5dfd8;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: 0.2s;
+
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+
+    border-color: #145c36;
+
+    box-shadow:
+    0 0 0 3px rgba(20,92,54,0.10);
+
+}
+
+textarea {
+
+    min-height: 125px;
+
+    resize: vertical;
+
+}
+
+
+/* =========================================================
+   ASSISTANT
+========================================================= */
+
+.assistant-card {
+
+    max-width: 800px;
+
+}
+
+.chat {
+
+    min-height: 210px;
+
+    max-height: 400px;
+
+    overflow-y: auto;
+
+    padding: 5px;
+
+}
+
+.message {
+
+    padding: 12px 15px;
+
+    margin: 10px 0;
+
+    border-radius: 10px;
+
+    max-width: 82%;
+
+    font-size: 14px;
+
+}
+
+.bot {
+
+    background: #edf5f0;
+
+}
+
+.user {
+
+    background: #145c36;
+
+    color: white;
+
+    margin-left: auto;
+
+}
+
+.chat-bar {
+
+    display: flex;
+
+    gap: 9px;
+
+    border-top: 1px solid #dfe6e1;
+
+    padding-top: 15px;
+
+}
+
+.chat-bar input {
+
+    margin: 0;
+
+}
+
+
+/* =========================================================
+   OWNER
+========================================================= */
+
+.owner {
+
+    background: #ffffff;
+
+}
+
+.login-box {
+
+    max-width: 500px;
+
+}
+
+.hidden {
+
+    display: none !important;
+
+}
+
+.notice {
+
+    padding: 14px 16px;
+
+    background: #edf5f0;
+
+    border-left: 4px solid #145c36;
+
+    border-radius: 7px;
+
+    color: #145c36;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* OWNER PRODUCTS */
+
+.owner-products {
+
+    display: grid;
+
+    grid-template-columns:
+    repeat(3, 1fr);
+
+    gap: 20px;
+
+}
+
+.owner-product {
+
+    background: white;
+
+    border: 1px solid #dfe6e1;
+
+    border-radius: 10px;
+
+    padding: 16px;
+
+    box-shadow:
+    0 3px 12px rgba(16,25,20,0.04);
+
+}
+
+.owner-product img {
+
+    width: 100%;
+
+    height: 175px;
+
+    object-fit: cover;
+
+    border-radius: 7px;
+
+    margin-bottom: 10px;
+
+}
+
+.owner-product small {
+
+    color: #145c36;
+
+    font-weight: 800;
+
+}
+
+.owner-actions {
+
+    display: flex;
+
+    gap: 8px;
+
+    flex-wrap: wrap;
+
+    margin-top: 15px;
+
+}
+
+.owner-actions button {
+
+    padding: 9px 12px;
+
+    border: 1px solid #d8e1db;
+
+    background: white;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+}
+
+.owner-actions button:hover {
+
+    border-color: #145c36;
+
+    color: #145c36;
+
+}
+
+.owner-actions .delete {
+
+    background: #7b2929;
+
+    color: white;
+
+    border-color: #7b2929;
+
+}
+
+
+/* =========================================================
+   REQUESTS + HISTORY
+========================================================= */
+
+.request-card {
+
+    background: white;
+
+    border: 1px solid #dfe6e1;
+
+    border-radius: 10px;
+
+    padding: 18px;
+
+    margin: 12px 0;
+
+    box-shadow:
+    0 3px 12px rgba(16,25,20,0.04);
+
+}
+
+.status {
+
+    display: inline-block;
+
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    background: #edf5f0;
+
+    color: #145c36;
+
+    font-size: 12px;
+
+    font-weight: bold;
+
+}
+
+.empty {
+
+    padding: 40px 25px;
+
+    border: 1px dashed #cbd7cf;
+
+    border-radius: 10px;
+
+    color: #68756e;
+
+    grid-column: 1 / -1;
+
+    text-align: center;
+
+    background: #fafcfb;
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+
+    background: #101914;
+
+    color: #d8e0db;
+
+    padding: 35px 24px;
+
+}
+
+.footer-content {
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media(max-width:1000px) {
+
+    .product-grid {
+
+        grid-template-columns:
+        repeat(3,1fr);
+
+    }
+
+    .owner-products {
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+    .two-column {
+
+        grid-template-columns:1fr;
+
+        gap:30px;
+
+    }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+========================================================= */
+
+@media(max-width:750px) {
+
+    .navbar {
+
+        padding:
+        13px 18px;
+
+    }
+
+    section {
+
+        padding:
+        60px 18px;
+
+    }
+
+    .container {
+
+        padding:
+        0 18px;
+
+    }
+
+    .hero {
+
+        padding:
+        75px 18px;
+
+    }
+
+    .section-title {
+
+        display:block;
+
+    }
+
+    .section-title > .muted {
+
+        margin-top:10px;
+
+    }
+
+    .product-grid {
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+    .product-image {
+
+        height:200px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media(max-width:600px) {
+
+    .navbar {
+
+        min-height:65px;
+
+    }
+
+    .logo {
+
+        font-size:22px;
+
+    }
+
+    .menu-button {
+
+        display:block;
+
+    }
+
+    .nav-links {
+
+        display:none;
+
+        position:absolute;
+
+        top:65px;
+
+        left:0;
+
+        right:0;
+
+        background:white;
+
+        padding:12px 18px 18px;
+
+        border-bottom:
+        1px solid #dfe6e1;
+
+        box-shadow:
+        0 8px 20px rgba(0,0,0,0.06);
+
+    }
+
+    .nav-links.open {
+
+        display:flex;
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .nav-links a {
+
+        display:block;
+
+        text-align:center;
+
+        padding:12px;
+
+    }
+
+    h1 {
+
+        font-size:
+        clamp(39px,12vw,55px);
+
+    }
+
+    h2 {
+
+        font-size:31px;
+
+    }
+
+    .hero p {
+
+        font-size:16px;
+
+    }
+
+    .hero-buttons {
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero-buttons .button {
+
+        width:100%;
+
+    }
+
+    .product-grid {
+
+        grid-template-columns:1fr;
+
+    }
+
+    .product-image {
+
+        height:240px;
+
+    }
+
+    .product-info p {
+
+        min-height:auto;
+
+    }
+
+    .owner-products {
+
+        grid-template-columns:1fr;
+
+    }
+
+    .card {
+
+        padding:18px;
+
+    }
+
+    .search-area {
+
+        display:block;
+
+    }
+
+    .search-area input {
+
+        min-width:100%;
+
+    }
+
+    .category-buttons {
+
+        overflow-x:auto;
+
+        flex-wrap:nowrap;
+
+        padding-bottom:7px;
+
+    }
+
+    .category-buttons button {
+
+        white-space:nowrap;
+
+    }
+
+    .chat-bar {
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+    }
+
+    .chat-bar .button {
+
+        width:100%;
+
+    }
+
+    .message {
+
+        max-width:92%;
+
+    }
+
+    .footer-content {
+
+        display:block;
+
+        text-align:center;
+
+    }
+
+    .footer-content > div + div {
+
+        margin-top:15px;
+
+    }
+
+    .button {
+
+        width:100%;
+
+    }
+
+    .owner-actions {
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+    }
+
+    .owner-actions button {
+
+        width:100%;
+
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+========================================================= */
+
+@media(max-width:380px) {
+
+    h1 {
+
+        font-size:38px;
+
+    }
+
+    .navbar {
+
+        padding:
+        11px 14px;
+
+    }
+
+    section {
+
+        padding:
+        50px 14px;
+
+    }
+
+    .container {
+
+        padding:
+        0 14px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =======================================================
+     HEADER
+======================================================== -->
+
+<header>
+
+<nav class="navbar">
+
+<a href="#" class="logo">
+Tebza Spaza
+</a>
+
+<button
+class="menu-button"
+id="menuButton"
+onclick="toggleMenu()"
+aria-label="Open menu"
+>
+☰
+</button>
+
+<div
+class="nav-links"
+id="navLinks"
+>
+
+<a href="#products"
+onclick="closeMenu()">
+Products
+</a>
+
+<a href="#request"
+onclick="closeMenu()">
+Request Product
+</a>
+
+<a href="#assistant"
+onclick="closeMenu()">
+Assistant
+</a>
+
+<a href="#owner"
+onclick="closeMenu()">
+Owner
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+
+<!-- =======================================================
+     HERO
+======================================================== -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="label">
+Student Convenience Store
+</div>
+
+<h1>
+
+Order what you need.
+
+<br>
+
+<span>
+We'll try to source it.
+</span>
+
+</h1>
+
+<p>
+
+Tebza Spaza provides everyday convenience products,
+student books and student accessories.
+
+If we don't have the product,
+tell us what you need and we'll try to source it.
+
+</p>
+
+<div class="hero-buttons">
+
+<a
+href="#products"
+class="button"
+>
+View Products
+</a>
+
+<a
+href="#request"
+class="button white"
+>
+Request a Product
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =======================================================
+     PRODUCTS
+======================================================== -->
+
+<section id="products">
+
+<div class="container">
+
+<div class="section-title">
+
+<div>
+
+<div class="label">
+Virtual Shelf
+</div>
+
+<h2>
+Available Products
+</h2>
+
+</div>
+
+<div class="muted">
+📍 Botshabelo J Section 2210
+</div>
+
+</div>
+
+
+<div class="search-area">
+
+<input
+type="text"
+id="search"
+placeholder="🔎 Search products..."
+oninput="displayProducts()"
+>
+
+<div
+id="categoryButtons"
+class="category-buttons"
+></div>
+
+</div>
+
+
+<div
+id="productGrid"
+class="product-grid"
+></div>
+
+</div>
+
+</section>
+
+
+<!-- =======================================================
+     REQUEST
+======================================================== -->
+
+<section
+id="request"
+class="green-section"
+>
+
+<div class="container two-column">
+
+<div>
+
+<div class="label">
+Product Request
+</div>
+
+<h2>
+Can't find what you need?
+</h2>
+
+<p class="muted">
+
+Customers can request products that are not
+currently available on the virtual shelf.
+
+Describe the product as clearly as possible.
+
+For books, include the title, author and edition
+if you know them.
+
+</p>
+
+<div class="notice">
+
+<strong>
+Tip:
+</strong>
+
+Give us as much information as possible
+so we can identify the correct product.
+
+</div>
+
+</div>
+
+
+<form
+id="requestForm"
+class="card"
+>
+
+<input
+id="customerName"
+required
+placeholder="Your name"
+>
+
+<input
+id="customerPhone"
+type="tel"
+required
+placeholder="Your WhatsApp number"
+>
+
+<input
+id="requestedProduct"
+required
+placeholder="Product or book wanted"
+>
+
+<input
+id="requestedQuantity"
+type="number"
+min="1"
+value="1"
+required
+placeholder="Quantity"
+>
+
+<textarea
+id="requestedDescription"
+placeholder="Describe exactly what you want"
+></textarea>
+
+<button
+class="button"
+type="submit"
+>
+
+📲 Send Request to WhatsApp
+
+</button>
+
+<p
+id="requestMessage"
+class="muted"
+></p>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- =======================================================
+     ASSISTANT
+======================================================== -->
+
+<section id="assistant">
+
+<div class="container">
+
+<div class="label">
+Tebza Assistant
+</div>
+
+<h2>
+Need help?
+</h2>
+
+<p class="muted">
+
+Ask the assistant about products and student items.
+
+</p>
+
+
+<div class="card assistant-card">
+
+<div
+id="chat"
+class="chat"
+>
+
+<div class="message bot">
+
+Hi 👋
+
+I can help you find groceries,
+student books and student accessories.
+
+If you cannot find something,
+you can request it from Tebza Spaza.
+
+</div>
+
+</div>
+
+
+<div class="chat-bar">
+
+<input
+id="assistantQuestion"
+placeholder="Ask something..."
+onkeydown="
+if(event.key==='Enter')
+askAssistant()
+"
+>
+
+<button
+class="button"
+onclick="askAssistant()"
+>
+
+Send
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =======================================================
+     OWNER
+======================================================== -->
+
+<section
+id="owner"
+class="owner"
+>
+
+<div class="container">
+
+<div class="label">
+Private Owner Area
+</div>
+
+<h2>
+Owner Dashboard
+</h2>
+
+
+<!-- LOGIN -->
+
+<div
+id="loginBox"
+class="card login-box"
+>
+
+<div class="notice">
+
+🔐 This area is for Tebza Spaza management.
+
+</div>
+
+<input
+id="ownerUsername"
+placeholder="Username"
+autocomplete="username"
+>
+
+<input
+id="ownerPassword"
+type="password"
+placeholder="Password"
+autocomplete="current-password"
+>
+
+<button
+class="button"
+onclick="ownerLogin()"
+>
+
+Login
+
+</button>
+
+<p
+id="loginError"
+class="muted"
+></p>
+
+</div>
+
+
+<!-- DASHBOARD -->
+
+<div
+id="dashboard"
+class="hidden"
+>
+
+
+<div class="card">
+
+<div class="section-title">
+
+<div>
+
+<div class="label">
+Control Centre
+</div>
+
+<h2>
+Manage Virtual Shelf
+</h2>
+
+</div>
+
+<button
+class="button white"
+onclick="logout()"
+>
+
+🔒 Lock Dashboard
+
+</button>
+
+</div>
+
+
+<div class="notice">
+
+Only products marked
+<strong>Visible</strong>
+are shown to customers.
+
+You can add, edit, hide, show and remove products.
+
+</div>
+
+
+<h3 id="formTitle">
+Add New Product
+</h3>
+
+
+<form id="productForm">
+
+<input
+id="productName"
+required
+placeholder="Product name"
+>
+
+
+<select id="productCategory">
+
+<option>
+Groceries
+</option>
+
+<option>
+Drinks
+</option>
+
+<option>
+Snacks
+</option>
+
+<option>
+Household
+</option>
+
+<option>
+Student Books
+</option>
+
+<option>
+Student Accessories
+</option>
+
+<option>
+Other
+</option>
+
+</select>
+
+
+<textarea
+id="productDescription"
+placeholder="Product description"
+></textarea>
+
+
+<label>
+
+<strong>
+Product photo
+</strong>
+
+</label>
+
+<br><br>
+
+<input
+id="productPhoto"
+type="file"
+accept="image/*"
+>
+
+
+<button
+class="button"
+type="submit"
+id="saveProductButton"
+>
+
+Add Product
+
+</button>
+
+
+<button
+class="button white hidden"
+type="button"
+id="cancelEditButton"
+onclick="cancelEdit()"
+>
+
+Cancel Edit
+
+</button>
+
+
+<p
+id="productMessage"
+class="muted"
+></p>
+
+</form>
+
+</div>
+
+
+<!-- OWNER SHELF -->
+
+<h3>
+Your Virtual Shelf
+</h3>
+
+<div
+id="ownerProducts"
+class="owner-products"
+></div>
+
+
+<!-- CUSTOMER REQUESTS -->
+
+<h3>
+Customer Requests
+</h3>
+
+<div
+id="customerRequests"
+></div>
+
+
+<!-- PREVIOUS RECORDS -->
+
+<h3>
+📋 Previous Records
+</h3>
+
+<p class="muted">
+
+Archived requests are kept here for your records.
+
+</p>
+
+<div
+id="previousRecords"
+></div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =======================================================
+     FOOTER
+======================================================== -->
+
+<footer>
+
+<div class="footer-content">
+
+<div>
+
+<strong>
+© 2026 Tebza Spaza
+</strong>
+
+<br>
+
+Student Convenience Store
+
+</div>
+
+<div>
+
+WhatsApp:
+083 990 1003
+
+<br>
+
+Botshabelo J Section 2210
+
+</div>
+
+</div>
+
+</footer>
+
+
+<script>
+
+/* =========================================================
+   DATABASE NAMES
+========================================================= */
+
+const PRODUCT_DATABASE =
+"tebza_spaza_products";
+
+const REQUEST_DATABASE =
+"tebza_spaza_requests";
+
+const HISTORY_DATABASE =
+"tebza_spaza_history";
+
+const LOGIN_DATABASE =
+"tebza_spaza_owner_logged_in";
+
+
+/* =========================================================
+   OWNER LOGIN
+========================================================= */
+
+const OWNER_USERNAME =
+"tebza";
+
+const OWNER_PASSWORD =
+"Tebza@2026!";
+
+
+/* =========================================================
+   PRODUCTS
+========================================================= */
+
+let products =
+JSON.parse(
+localStorage.getItem(PRODUCT_DATABASE)
+) || [];
+
+
+/* =========================================================
+   EDITING
+========================================================= */
+
+let editingProductId = null;
+
+
+/* =========================================================
+   CATEGORY
+========================================================= */
+
+let selectedCategory = "All";
+
+
+/* =========================================================
+   STARTER PRODUCTS
+========================================================= */
+
+if(products.length === 0){
+
+products = [
+
+{
+id: Date.now()+1,
+name:"A4 Notebook",
+category:"Student Accessories",
+description:
+"Useful for lectures, notes and assignments.",
+image:"",
+visible:true
+},
+
+{
+id: Date.now()+2,
+name:"Scientific Calculator",
+category:"Student Accessories",
+description:
+"Useful for accounting, mathematics and science.",
+image:"",
+visible:true
+},
+
+{
+id: Date.now()+3,
+name:"Black Pens",
+category:"Student Accessories",
+description:
+"Everyday writing pens for students.",
+image:"",
+visible:true
+},
+
+{
+id: Date.now()+4,
+name:"Highlighters",
+category:"Student Accessories",
+description:
+"Useful for studying and revision.",
+image:"",
+visible:true
+},
+
+{
+id: Date.now()+5,
+name:"Student Textbook",
+category:"Student Books",
+description:
+"Request the exact title and edition if it is not available.",
+image:"",
+visible:true
+},
+
+{
+id: Date.now()+6,
+name:"Bottled Water",
+category:"Drinks",
+description:
+"Everyday refreshment.",
+image:"",
+visible:true
+},
+
+{
+id: Date.now()+7,
+name:"Cold Drink",
+category:"Drinks",
+description:
+"Everyday drink selection.",
+image:"",
+visible:true
+},
+
+{
+id: Date.now()+8,
+name:"Instant Noodles",
+category:"Groceries",
+description:
+"Quick student meal option.",
+image:"",
+visible:true
+}
+
+];
+
+saveProducts();
+
+}
+
+
+/* =========================================================
+   SAVE PRODUCTS
+========================================================= */
+
+function saveProducts(){
+
+localStorage.setItem(
+PRODUCT_DATABASE,
+JSON.stringify(products)
+);
+
+}
+
+
+/* =========================================================
+   ESCAPE HTML
+========================================================= */
+
+function escapeHTML(text){
+
+const element =
+document.createElement("div");
+
+element.textContent =
+text || "";
+
+return element.innerHTML;
+
+}
+
+
+/* =========================================================
+   PLACEHOLDER IMAGE
+========================================================= */
+
+function placeholderImage(){
+
+return "data:image/svg+xml;charset=UTF-8," +
+
+encodeURIComponent(
+
+"<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500'>" +
+
+"<rect width='100%' height='100%' fill='#edf5f0'/>" +
+
+"<text x='50%' y='50%' " +
+
+"text-anchor='middle' " +
+
+"dominant-baseline='middle' " +
+
+"font-family='Arial' " +
+
+"font-size='30' " +
+
+"fill='#145c36'>" +
+
+"Tebza Spaza" +
+
+"</text>" +
+
+"</svg>"
+
+);
+
+}
+
+
+/* =========================================================
+   VISIBLE PRODUCTS
+========================================================= */
+
+function visibleProducts(){
+
+return products.filter(
+product => product.visible
+);
+
+}
+
+
+/* =========================================================
+   CATEGORY BUTTONS
+========================================================= */
+
+function displayCategories(){
+
+const container =
+document.getElementById(
+"categoryButtons"
+);
+
+const categories = [
+
+"All",
+
+...new Set(
+
+visibleProducts()
+.map(product =>
+product.category
+)
+
+)
+
+];
+
+container.innerHTML = "";
+
+
+categories.forEach(category => {
+
+const button =
+document.createElement("button");
+
+button.textContent =
+category;
+
+if(category === selectedCategory){
+
+button.classList.add("active");
+
+}
+
+button.onclick = function(){
+
+selectedCategory =
+category;
+
+displayCategories();
+
+displayProducts();
+
+};
+
+container.appendChild(button);
+
+});
+
+}
+
+
+/* =========================================================
+   DISPLAY PRODUCTS
+========================================================= */
+
+function displayProducts(){
+
+const grid =
+document.getElementById(
+"productGrid"
+);
+
+const search =
+document.getElementById(
+"search"
+).value
+.toLowerCase()
+.trim();
+
+
+const filtered =
+visibleProducts().filter(product => {
+
+const matchesCategory =
+
+selectedCategory === "All" ||
+
+product.category ===
+selectedCategory;
+
+
+const matchesSearch =
+
+product.name
+.toLowerCase()
+.includes(search) ||
+
+product.description
+.toLowerCase()
+.includes(search);
+
+
+return (
+matchesCategory &&
+matchesSearch
+);
+
+});
+
+
+grid.innerHTML = "";
+
+
+if(filtered.length === 0){
+
+grid.innerHTML = `
+
+<div class="empty">
+
+<strong>
+No matching products found.
+</strong>
+
+<br><br>
+
+You can use the
+<strong>Product Request</strong>
+section to ask Tebza to source it.
+
+</div>
+
+`;
+
+return;
+
+}
+
+
+filtered.forEach(product => {
+
+const article =
+document.createElement("article");
+
+article.className =
+"product";
+
+
+article.innerHTML = `
+
+<img
+
+class="product-image"
+
+src="${
+product.image ||
+placeholderImage()
+}"
+
+alt="${escapeHTML(product.name)}"
+
+>
+
+
+<div class="product-info">
+
+<small>
+
+${escapeHTML(product.category)}
+
+</small>
+
+
+<h3>
+
+${escapeHTML(product.name)}
+
+</h3>
+
+
+<p>
+
+${escapeHTML(product.description)}
+
+</p>
+
+
+<button
+
+class="button"
+
+onclick="requestThisProduct(${JSON.stringify(product.name)})"
+
+>
+
+Request This Product
+
+</button>
+
+</div>
+
+`;
+
+grid.appendChild(article);
+
+});
+
+}
+
+
+/* =========================================================
+   REQUEST PRODUCT
+========================================================= */
+
+function requestThisProduct(name){
+
+document.getElementById(
+"requestedProduct"
+).value = name;
+
+document.getElementById(
+"request"
+).scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+
+/* =========================================================
+   CUSTOMER REQUEST
+========================================================= */
+
+document.getElementById(
+"requestForm"
+).addEventListener(
+"submit",
+function(event){
+
+event.preventDefault();
+
+
+const customer = {
+
+name:
+document.getElementById(
+"customerName"
+).value.trim(),
+
+phone:
+document.getElementById(
+"customerPhone"
+).value.trim(),
+
+product:
+document.getElementById(
+"requestedProduct"
+).value.trim(),
+
+quantity:
+document.getElementById(
+"requestedQuantity"
+).value,
+
+description:
+document.getElementById(
+"requestedDescription"
+).value.trim()
+|| "None",
+
+date:
+new Date().toLocaleString(),
+
+status:
+"New"
+
+};
+
+
+let requests =
+
+JSON.parse(
+localStorage.getItem(
+REQUEST_DATABASE
+)
+) || [];
+
+
+requests.unshift(customer);
+
+
+localStorage.setItem(
+REQUEST_DATABASE,
+JSON.stringify(requests)
+);
+
+
+/* WHATSAPP */
+
+const message =
+
+`TEBZA SPAZA PRODUCT REQUEST
+
+Customer: ${customer.name}
+
+WhatsApp: ${customer.phone}
+
+Product: ${customer.product}
+
+Quantity: ${customer.quantity}
+
+Description:
+${customer.description}
+
+Location:
+Botshabelo J Section 2210`;
+
+
+document.getElementById(
+"requestMessage"
+).textContent =
+"Opening WhatsApp...";
+
+
+window.open(
+
+"https://wa.me/27839901003?text=" +
+
+encodeURIComponent(message),
+
+"_blank"
+
+);
+
+
+renderCustomerRequests();
+
+}
+
+);
+
+
+/* =========================================================
+   ASSISTANT
+========================================================= */
+
+function askAssistant(){
+
+const input =
+document.getElementById(
+"assistantQuestion"
+);
+
+const question =
+input.value.trim();
+
+
+if(!question){
+
+return;
+
+}
+
+
+const chat =
+document.getElementById(
+"chat"
+);
+
+
+chat.innerHTML += `
+
+<div class="message user">
+
+${escapeHTML(question)}
+
+</div>
+
+`;
+
+
+const q =
+question.toLowerCase();
+
+
+let answer;
+
+
+if(q.includes("book")){
+
+answer =
+"Look under Student Books. If the exact book is not available, use Product Request and give the title, author and edition.";
+
+}
+
+else if(
+q.includes("account") ||
+q.includes("study")
+){
+
+answer =
+"For accounting students, useful items include notebooks, calculators, pens and highlighters.";
+
+}
+
+else if(
+q.includes("pen") ||
+q.includes("stationery")
+){
+
+answer =
+"Check Student Accessories. If the item is not there, submit a product request.";
+
+}
+
+else if(
+q.includes("food") ||
+q.includes("eat")
+){
+
+answer =
+"Check the Groceries and Snacks categories for available products.";
+
+}
+
+else if(
+q.includes("drink")
+){
+
+answer =
+"Check the Drinks category.";
+
+}
+
+else{
+
+answer =
+"I can help you find groceries, drinks, student books and student accessories. If you cannot find something, submit a Product Request.";
+
+}
+
+
+chat.innerHTML += `
+
+<div class="message bot">
+
+${answer}
+
+</div>
+
+`;
+
+
+input.value = "";
+
+chat.scrollTop =
+chat.scrollHeight;
+
+}
+
+
+/* =========================================================
+   OWNER LOGIN
+========================================================= */
+
+function ownerLogin(){
+
+const username =
+document.getElementById(
+"ownerUsername"
+).value;
+
+const password =
+document.getElementById(
+"ownerPassword"
+).value;
+
+
+if(
+username === OWNER_USERNAME &&
+password === OWNER_PASSWORD
+){
+
+sessionStorage.setItem(
+LOGIN_DATABASE,
+"true"
+);
+
+document.getElementById(
+"loginError"
+).textContent = "";
+
+openDashboard();
+
+}
+
+else{
+
+document.getElementById(
+"loginError"
+).textContent =
+"Incorrect username or password.";
+
+}
+
+}
+
+
+/* =========================================================
+   OPEN DASHBOARD
+========================================================= */
+
+function openDashboard(){
+
+document.getElementById(
+"loginBox"
+).classList.add(
+"hidden"
+);
+
+document.getElementById(
+"dashboard"
+).classList.remove(
+"hidden"
+);
+
+displayOwnerProducts();
+
+renderCustomerRequests();
+
+renderPreviousRecords();
+
+}
+
+
+/* =========================================================
+   LOGOUT
+========================================================= */
+
+function logout(){
+
+sessionStorage.removeItem(
+LOGIN_DATABASE
+);
+
+document.getElementById(
+"dashboard"
+).classList.add(
+"hidden"
+);
+
+document.getElementById(
+"loginBox"
+).classList.remove(
+"hidden"
+);
+
+}
+
+
+/* =========================================================
+   ADD / EDIT PRODUCT
+========================================================= */
+
+document.getElementById(
+"productForm"
+).addEventListener(
+"submit",
+function(event){
+
+event.preventDefault();
+
+
+const name =
+document.getElementById(
+"productName"
+).value.trim();
+
+
+const category =
+document.getElementById(
+"productCategory"
+).value;
+
+
+const description =
+document.getElementById(
+"productDescription"
+).value.trim();
+
+
+const photo =
+document.getElementById(
+"productPhoto"
+).files[0];
+
+
+/* EXCLUDE BREAD */
+
+if(
+ /bread|bakery/i.test(name)
+){
+
+document.getElementById(
+"productMessage"
+).textContent =
+"Bread and bakery products are excluded.";
+
+return;
+
+}
+
+
+/* IMAGE */
+
+if(photo){
+
+if(photo.size >
+5 * 1024 * 1024){
+
+document.getElementById(
+"productMessage"
+).textContent =
+"Please use an image smaller than 5 MB.";
+
+return;
+
+}
+
+
+const reader =
+new FileReader();
+
+
+reader.onload =
+function(){
+
+saveProduct(
+name,
+category,
+description,
+reader.result
+);
+
+};
+
+
+reader.readAsDataURL(photo);
+
+}
+
+else{
+
+saveProduct(
+name,
+category,
+description,
+""
+);
+
+}
+
+}
+
+);
+
+
+/* =========================================================
+   SAVE PRODUCT
+========================================================= */
+
+function saveProduct(
+name,
+category,
+description,
+image
+){
+
+if(editingProductId !== null){
+
+const product =
+products.find(
+p =>
+p.id ===
+editingProductId
+);
+
+
+if(!product){
+
+return;
+
+}
+
+
+product.name =
+name;
+
+product.category =
+category;
+
+product.description =
+description;
+
+
+if(image){
+
+product.image =
+image;
+
+}
+
+
+document.getElementById(
+"productMessage"
+).textContent =
+"Product updated.";
+
+}
+
+else{
+
+products.unshift({
+
+id: Date.now(),
+
+name:name,
+
+category:category,
+
+description:description,
+
+image:image,
+
+visible:true
+
+});
+
+
+document.getElementById(
+"productMessage"
+).textContent =
+"Product added to the virtual shelf.";
+
+}
+
+
+saveProducts();
+
+resetProductForm();
+
+displayCategories();
+
+displayProducts();
+
+displayOwnerProducts();
+
+}
+
+
+/* =========================================================
+   EDIT PRODUCT
+========================================================= */
+
+function editProduct(id){
+
+const product =
+products.find(
+p =>
+p.id === id
+);
+
+
+if(!product){
+
+return;
+
+}
+
+
+editingProductId =
+id;
+
+
+document.getElementById(
+"formTitle"
+).textContent =
+"Edit Product";
+
+
+document.getElementById(
+"productName"
+).value =
+product.name;
+
+
+document.getElementById(
+"productCategory"
+).value =
+product.category;
+
+
+document.getElementById(
+"productDescription"
+).value =
+product.description;
+
+
+document.getElementById(
+"saveProductButton"
+).textContent =
+"Save Changes";
+
+
+document.getElementById(
+"cancelEditButton"
+).classList.remove(
+"hidden"
+);
+
+}
+
+
+/* =========================================================
+   CANCEL EDIT
+========================================================= */
+
+function cancelEdit(){
+
+resetProductForm();
+
+}
+
+
+/* =========================================================
+   RESET FORM
+========================================================= */
+
+function resetProductForm(){
+
+editingProductId =
+null;
+
+
+document.getElementById(
+"productForm"
+).reset();
+
+
+document.getElementById(
+"formTitle"
+).textContent =
+"Add New Product";
+
+
+document.getElementById(
+"saveProductButton"
+).textContent =
+"Add Product";
+
+
+document.getElementById(
+"cancelEditButton"
+).classList.add(
+"hidden"
+);
+
+}
+
+
+/* =========================================================
+   HIDE / SHOW
+========================================================= */
+
+function toggleProduct(id){
+
+const product =
+products.find(
+p =>
+p.id === id
+);
+
+
+if(product){
+
+product.visible =
+!product.visible;
+
+saveProducts();
+
+displayCategories();
+
+displayProducts();
+
+displayOwnerProducts();
+
+}
+
+}
+
+
+/* =========================================================
+   DELETE PRODUCT
+========================================================= */
+
+function deleteProduct(id){
+
+const confirmDelete =
+confirm(
+"Remove this product permanently?"
+);
+
+
+if(!confirmDelete){
+
+return;
+
+}
+
+
+products =
+products.filter(
+product =>
+product.id !== id
+);
+
+
+saveProducts();
+
+displayCategories();
+
+displayProducts();
+
+displayOwnerProducts();
+
+}
+
+
+/* =========================================================
+   OWNER PRODUCTS
+========================================================= */
+
+function displayOwnerProducts(){
+
+const container =
+document.getElementById(
+"ownerProducts"
+);
+
+
+container.innerHTML = "";
+
+
+if(products.length === 0){
+
+container.innerHTML = `
+
+<div class="empty">
+
+Your virtual shelf is empty.
+
+</div>
+
+`;
+
+return;
+
+}
+
+
+products.forEach(product => {
+
+const item =
+document.createElement("div");
+
+item.className =
+"owner-product";
+
+
+item.innerHTML = `
+
+${
+product.image
+
+?
+
+`<img
+src="${product.image}"
+alt="${escapeHTML(product.name)}">`
+
+:
+
+`<img
+src="${placeholderImage()}"
+alt="Tebza Spaza">`
+
+}
+
+
+<small>
+
+${escapeHTML(product.category)}
+
+·
+
+<strong>
+
+${
+product.visible
+?
+"Visible"
+:
+"Hidden"
+}
+
+</strong>
+
+</small>
+
+
+<h3>
+
+${escapeHTML(product.name)}
+
+</h3>
+
+
+<p class="muted">
+
+${escapeHTML(product.description)}
+
+</p>
+
+
+<div class="owner-actions">
+
+
+<button
+onclick="editProduct(${product.id})"
+>
+
+Edit
+
+</button>
+
+
+<button
+onclick="toggleProduct(${product.id})"
+>
+
+${
+product.visible
+?
+"Hide"
+:
+"Show"
+}
+
+</button>
+
+
+<button
+class="delete"
+onclick="deleteProduct(${product.id})"
+>
+
+Remove
+
+</button>
+
+
+</div>
+
+`;
+
+container.appendChild(item);
+
+});
+
+}
+
+
+/* =========================================================
+   CUSTOMER REQUESTS
+========================================================= */
+
+function renderCustomerRequests(){
+
+const container =
+document.getElementById(
+"customerRequests"
+);
+
+
+let requests =
+
+JSON.parse(
+localStorage.getItem(
+REQUEST_DATABASE
+)
+) || [];
+
+
+container.innerHTML = "";
+
+
+if(requests.length === 0){
+
+container.innerHTML = `
+
+<p class="muted">
+
+No customer requests yet.
+
+</p>
+
+`;
+
+return;
+
+}
+
+
+requests.forEach(
+(request,index) => {
+
+const item =
+document.createElement(
+"div"
+);
+
+item.className =
+"request-card";
+
+
+item.innerHTML = `
+
+<strong>
+
+${escapeHTML(request.product)}
+
+</strong>
+
+<br><br>
+
+Customer:
+${escapeHTML(request.name)}
+
+<br>
+
+WhatsApp:
+${escapeHTML(request.phone)}
+
+<br>
+
+Quantity:
+${escapeHTML(request.quantity)}
+
+<br>
+
+Description:
+${escapeHTML(request.description)}
+
+<br>
+
+Date:
+${escapeHTML(request.date)}
+
+<br><br>
+
+<span class="status">
+
+${escapeHTML(request.status || "New")}
+
+</span>
+
+<br><br>
+
+<button
+onclick="archiveRequest(${index})"
+>
+
+Archive Request
+
+</button>
+
+`;
+
+container.appendChild(item);
+
+});
+
+}
+
+
+/* =========================================================
+   ARCHIVE REQUEST
+========================================================= */
+
+function archiveRequest(index){
+
+let requests =
+
+JSON.parse(
+localStorage.getItem(
+REQUEST_DATABASE
+)
+) || [];
+
+
+let history =
+
+JSON.parse(
+localStorage.getItem(
+HISTORY_DATABASE
+)
+) || [];
+
+
+const request =
+requests[index];
+
+
+if(!request){
+
+return;
+
+}
+
+
+request.status =
+"Archived";
+
+
+request.archivedDate =
+new Date().toLocaleString();
+
+
+history.unshift(
+request
+);
+
+
+localStorage.setItem(
+HISTORY_DATABASE,
+JSON.stringify(history)
+);
+
+
+requests.splice(index,1);
+
+
+localStorage.setItem(
+REQUEST_DATABASE,
+JSON.stringify(requests)
+);
+
+
+renderCustomerRequests();
+
+renderPreviousRecords();
+
+}
+
+
+/* =========================================================
+   PREVIOUS RECORDS
+========================================================= */
+
+function renderPreviousRecords(){
+
+const container =
+document.getElementById(
+"previousRecords"
+);
+
+
+let history =
+
+JSON.parse(
+localStorage.getItem(
+HISTORY_DATABASE
+)
+) || [];
+
+
+container.innerHTML = "";
+
+
+if(history.length === 0){
+
+container.innerHTML = `
+
+<p class="muted">
+
+No previous records yet.
+
+</p>
+
+`;
+
+return;
+
+}
+
+
+history.forEach(
+(record,index) => {
+
+const item =
+document.createElement(
+"div"
+);
+
+item.className =
+"request-card";
+
+
+item.innerHTML = `
+
+<strong>
+
+${escapeHTML(record.product)}
+
+</strong>
+
+<br><br>
+
+Customer:
+${escapeHTML(record.name)}
+
+<br>
+
+WhatsApp:
+${escapeHTML(record.phone)}
+
+<br>
+
+Quantity:
+${escapeHTML(record.quantity)}
+
+<br>
+
+Description:
+${escapeHTML(record.description)}
+
+<br>
+
+Original Date:
+${escapeHTML(record.date)}
+
+<br>
+
+<span class="status">
+
+${escapeHTML(record.status)}
+
+</span>
+
+<br>
+
+Archived:
+${escapeHTML(record.archivedDate)}
+
+<br><br>
+
+<button
+onclick="deleteHistoryRecord(${index})"
+>
+
+Delete Record
+
+</button>
+
+`;
+
+container.appendChild(item);
+
+});
+
+}
+
+
+/* =========================================================
+   DELETE HISTORY RECORD
+========================================================= */
+
+function deleteHistoryRecord(index){
+
+const confirmDelete =
+confirm(
+"Delete this previous record permanently?"
+);
+
+
+if(!confirmDelete){
+
+return;
+
+}
+
+
+let history =
+
+JSON.parse(
+localStorage.getItem(
+HISTORY_DATABASE
+)
+) || [];
+
+
+history.splice(index,1);
+
+
+localStorage.setItem(
+HISTORY_DATABASE,
+JSON.stringify(history)
+);
+
+
+renderPreviousRecords();
+
+}
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+function toggleMenu(){
+
+const menu =
+document.getElementById(
+"navLinks"
+);
+
+menu.classList.toggle(
+"open"
+);
+
+}
+
+
+function closeMenu(){
+
+document.getElementById(
+"navLinks"
+).classList.remove(
+"open"
+);
+
+}
+
+
+/* =========================================================
+   START WEBSITE
+========================================================= */
+
+displayCategories();
+
+displayProducts();
+
+
+if(
+sessionStorage.getItem(
+LOGIN_DATABASE
+) === "true"
+){
+
+openDashboard();
+
+}
+
+</script>
+
+</body>
+
+</html>
